@@ -1,0 +1,24 @@
+Cleaning Report
+================================================================================
+
+[Energy Data]
+Original rows: 43824
+Rows after cleaning: 43824
+Duplicate timestamps handled: 0
+Missing values before handling: {'utc_timestamp': 0, 'cet_cest_timestamp': 0, 'ES_load_actual_entsoe_transparency': 19}
+Missing values after initial handling: {'utc_timestamp': 0, 'cet_cest_timestamp': 0, 'ES_load_actual_entsoe_transparency': 0}
+Missing values after outlier handling: {'utc_timestamp': 0, 'cet_cest_timestamp': 0, 'ES_load_actual_entsoe_transparency': 0}
+Outliers detected by IQR: {'ES_load_actual_entsoe_transparency': 0}
+
+[Weather Data]
+Original rows: 350640
+Rows after cleaning: 350640
+Duplicate timestamps handled: 0
+Missing values before handling: {'time': 0, 'precipitation': 0, 'temperature': 0, 'irradiance_surface': 0, 'irradiance_toa': 0, 'snowfall': 0, 'snow_mass': 0, 'cloud_cover': 0, 'air_density': 0}
+Missing values after initial handling: {'time': 0, 'precipitation': 0, 'temperature': 0, 'irradiance_surface': 0, 'irradiance_toa': 0, 'snowfall': 0, 'snow_mass': 0, 'cloud_cover': 0, 'air_density': 0}
+Missing values after outlier handling: {'time': 0, 'precipitation': 0, 'temperature': 0, 'irradiance_surface': 0, 'irradiance_toa': 0, 'snowfall': 0, 'snow_mass': 0, 'cloud_cover': 0, 'air_density': 0}
+Outliers detected by IQR: {'precipitation': 36773, 'temperature': 3, 'irradiance_surface': 709, 'irradiance_toa': 0, 'snowfall': 0, 'snow_mass': 70224, 'cloud_cover': 0, 'air_density': 8}
+
+[Final Dataset]
+Final rows after merge: 43824
+Final saved path: C:\Users\Thalassa\OneDrive\Documentos\djy项目\STLF-MultiModel-Forecasting\data\processed\cleaned_data.csv

@@ -1,0 +1,25 @@
+Final Evaluation Report
+================================================================================
+Compared models: ['GRU', 'Gradient Boosting', 'LSTM', 'Linear Regression', 'Persistence Baseline', 'Random Forest']
+
+[Test Metrics]
+Random Forest | MAE=191.8481, RMSE=271.3351, MAPE=0.6965
+Gradient Boosting | MAE=192.2077, RMSE=265.1658, MAPE=0.6997
+Linear Regression | MAE=201.5563, RMSE=290.3834, MAPE=0.7328
+LSTM | MAE=285.9393, RMSE=361.5741, MAPE=1.0661
+GRU | MAE=311.6632, RMSE=400.4584, MAPE=1.1328
+Persistence Baseline | MAE=971.1705, RMSE=1259.9131, MAPE=3.5349
+
+Best model: Random Forest
+Best model test MAPE: 0.6965
+
+[Generated Figures]
+results\figures\model_mape_comparison.png
+results\figures\model_rmse_comparison.png
+results\figures\best_model_prediction_curve.png
+results\figures\best_model_error_distribution.png
+results\figures\deep_training_loss.png
+
+[Simple Interpretation]
+The best traditional ML model outperforms the deep learning models by test MAPE.
+The error distribution figure helps check whether prediction errors are centered near zero and whether large errors appear in certain high-load periods.

@@ -1,0 +1,11 @@
+Scaling Report
+================================================================================
+X_train original shape: (30542, 24, 26)
+X_val original shape: (6544, 24, 26)
+X_test original shape: (6546, 24, 26)
+X_train_scaled shape: (30542, 24, 26)
+X_val_scaled shape: (6544, 24, 26)
+X_test_scaled shape: (6546, 24, 26)
+Scaler saved path: models\scaler_x.pkl
+Scaler fit data: X_train only
+y_train/y_val/y_test are not scaled.

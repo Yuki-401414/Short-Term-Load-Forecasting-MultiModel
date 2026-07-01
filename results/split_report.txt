@@ -1,0 +1,20 @@
+Train/Validation/Test Split Report
+================================================================================
+Total samples: 43632
+Train samples: 30542
+Validation samples: 6544
+Test samples: 6546
+X_train.shape: (30542, 24, 26)
+X_val.shape: (6544, 24, 26)
+X_test.shape: (6546, 24, 26)
+y_train.shape: (30542,)
+y_val.shape: (6544,)
+y_test.shape: (6546,)
+Keep time order: True
+Saved directory: data\processed
+X_train saved path: data\processed\X_train.npy
+y_train saved path: data\processed\y_train.npy
+X_val saved path: data\processed\X_val.npy
+y_val saved path: data\processed\y_val.npy
+X_test saved path: data\processed\X_test.npy
+y_test saved path: data\processed\y_test.npy

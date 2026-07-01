@@ -1,0 +1,12 @@
+Dataset Construction Report
+================================================================================
+Original featured_data.csv rows: 43656
+lookback: 24
+horizon: 1
+X.shape: (43632, 24, 26)
+y.shape: (43632,)
+Number of feature columns: 26
+Saved directory: data\processed
+X saved path: data\processed\X.npy
+y saved path: data\processed\y.npy
+Feature columns path: data\processed\feature_columns.txt

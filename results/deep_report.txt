@@ -1,0 +1,21 @@
+Deep Learning Report
+================================================================================
+Trained deep learning models: ['LSTM', 'GRU']
+Use GPU: False
+Use y standardization: True
+Main parameters: {'epochs': 30, 'batch_size': 64, 'hidden_dim': 64, 'num_layers': 2, 'learning_rate': 0.001, 'patience': 5}
+
+[Test Metrics]
+LSTM | MAE=285.9393, RMSE=361.5741, MAPE=1.0661
+GRU | MAE=311.6632, RMSE=400.4584, MAPE=1.1328
+
+Best deep model by test MAPE: LSTM
+
+[Model Weight Paths]
+LSTM: models\deep\lstm_best.pt
+GRU: models\deep\gru_best.pt
+
+Predictions saved path: results/deep_predictions.csv
+Metrics saved path: results/deep_metrics.csv
+Training log saved path: results/deep_training_log.csv
+Y scaler saved path: models/scaler_y.pkl

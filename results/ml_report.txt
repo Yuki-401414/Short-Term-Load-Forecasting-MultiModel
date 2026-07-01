@@ -1,0 +1,26 @@
+Traditional Machine Learning Report
+================================================================================
+Trained models: ['Persistence Baseline', 'Linear Regression', 'Random Forest', 'Gradient Boosting']
+
+[Metrics]
+Persistence Baseline | val | MAE=1087.8484, RMSE=1422.6878, MAPE=3.7905
+Persistence Baseline | test | MAE=971.1705, RMSE=1259.9131, MAPE=3.5349
+Linear Regression | val | MAE=207.6278, RMSE=300.7420, MAPE=0.7252
+Linear Regression | test | MAE=201.5563, RMSE=290.3834, MAPE=0.7328
+Random Forest | val | MAE=200.6163, RMSE=281.2412, MAPE=0.6885
+Random Forest | test | MAE=191.8481, RMSE=271.3351, MAPE=0.6965
+Gradient Boosting | val | MAE=202.4682, RMSE=272.9039, MAPE=0.7021
+Gradient Boosting | test | MAE=192.2077, RMSE=265.1658, MAPE=0.6997
+
+Best model by test MAPE: Random Forest
+
+[Model Paths]
+Persistence Baseline: models\ml\persistence_baseline.pkl
+Linear Regression: models\ml\linear_regression.pkl
+Random Forest: models\ml\random_forest.pkl
+Gradient Boosting: models\ml\gradient_boosting.pkl
+
+Metrics saved path: results\ml_metrics.csv
+Predictions saved path: results\ml_predictions.csv
+
+Persistence Baseline note: current X is standardized, so the baseline uses previous y value as a simple fallback.
